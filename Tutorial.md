@@ -1,3 +1,4 @@
+# Tutorial for using krepp indexes for metagenomic sequence analysis
 ## Building an index from multiple reference genomes
 Given a set of reference genomes and a backbone tree, krepp can build an LSH index with colored k-mers by running
 ```bash
