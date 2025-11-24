@@ -30,7 +30,7 @@ Quite similarly, you can place reads by running:
 krepp --num-threads 8 place -i index_toy -q query_toy.fq | tee placements_toy.jplace
 ```
 
-The resulting placement file is a JSON file in a special format called [jplace](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0031009):
+The resulting placement file is a JSON file in a special format called [jplace](https://doi.org/10.1371/journal.pone.0031009):
 ```bash
 head -n20 placements_toy.jplace
 ```
