@@ -1,2 +1,2 @@
-# Task specific tutorials for using krepp for metagenomic analysis
+# Task specific tutorials for metagenomic analysis
 Soon.
