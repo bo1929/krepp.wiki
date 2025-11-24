@@ -5,7 +5,7 @@
 ### [Quickstart with a microbial index][quickstart]
 ### [Indexing reference genomes][indexing]
 ### [Available reference indexes][index-catalogue]
-### [Tutorials][tutorials]
+### [Tutorial][tutorial]
 
 [home]: https://github.com/bo1929/krepp/wiki
 [quickstart]: https://github.com/bo1929/krepp/wiki/Quickstart
@@ -13,4 +13,4 @@
 [toy-example]: https://github.com/bo1929/krepp/wiki/A-toy-example-for-testing
 [indexing]: https://github.com/bo1929/krepp/wiki/Indexing-reference-genomes
 [index-catalogue]: https://github.com/bo1929/krepp/wiki/Available-reference-indexes
-[tutorials]: https://github.com/bo1929/krepp/wiki/Tutorials
+[tutorial]: https://github.com/bo1929/krepp/wiki/Tutorial
