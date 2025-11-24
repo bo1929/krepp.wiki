@@ -1,2 +1,3 @@
-# Task specific tutorials for metagenomic analysis
-Soon.
+Task specific tutorials for various metagenomic analyses
+
+*Soon.*
