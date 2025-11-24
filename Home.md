@@ -7,30 +7,6 @@ A k-mer-based maximum likelihood tool for estimating distances of reads to genom
 - [Practical distance estimation by sketching a file](#practical-distance-estimation-by-sketching-a-file)
 - [A toy example for testing](#a-toy-example-for-testing)
 
-## Quick start
-### Installing krepp or compiling from source
-#### Using `conda` (recommended)
-The easist way to install krepp is by using [conda](https://anaconda.org/bioconda/krepp)
-```bash
-conda install bioconda::krepp 
-```
-#### Precompiled binaries
-Pre-compiled binaries are only available, see the [latest release](https://github.com/bo1929/krepp/releases/tag/v0.5.0).
-
-#### Compilation
-To compile from the source, simply clone the repository with its submodules and compile with
-```bash
-git clone --recurse-submodules -j8 https://github.com/bo1929/krepp.git
-cd krepp && make
-```
-and run `./krepp --help`. Then, perhaps, copy it to a directory you have in your `$PATH` (e.g., `cp ./krepp ~/.local/bin`).
-
-### Notes on compilation and binaries
-- You may have `libcurl` on your system (or you can install it -- e.g., `sudo apt install curl`), this enables using URLs instead of paths and retrieve FASTA/FASTQ files from FTP servers (e.g., NCBI, and allowing gzip compressed files as well).
-If you would like to utilize this feature, either simply compile by running `make dynamic`, or download the appropriate binary.
-- If OpenMP is not available on your machine, you won't be able to benefit from parallel processing, but you can still compile krepp. For installing/configuring OpenMP on macOS, you might find [this](https://stackoverflow.com/questions/43555410/enable-openmp-support-in-clang-in-mac-os-x-sierra-mojave) useful.
-- krepp is optimized for x86-64 CPU architecture, but can be still used on ARM CPUs.
-- If you would like to use another compiler which is on your path; specify it via `COMPILER` variable when running `make` (e.g., `make COMPILER=g++-14`).
 
 ### Building an index from multiple reference genomes
 Given a set of reference genomes and a backbone tree, krepp can build an LSH index with colored k-mers by running
@@ -128,69 +104,6 @@ krepp seek -i $SKETCH_PATH -q $QUERY_FILE --num-threads $NUM_THREADS -o ${QUERY_
 
 The output is in a tab-separated format with two columns: *i)* the sequence ID and *ii)* the distance estimate.
 
-### A toy example for testing
-
-#### Constructing a small index
-You can build it from scratch consisting of only 25 genomes provided in `test/` to make yourself familiar with `krepp`.
-```bash
-cd test/
-tar -xvf references_toy.tar.gz && xz -d references_toy/*
-../krepp index -h 11 -k 27 -w 35 -o index_toy -i input_map.tsv -t tree_toy.nwk --num-threads 8
-```
-This command took only a couple of seconds and used $<$1.5GB memory for 6,975,500 indexed *k*-mers on a machine with Intel Xeon Silver 4110 CPUs.
-The resulting index will be stored in `index_toy`.
-Alternatively, you could download one of the larger public libraries to make it more realistic and use it also for your novel query sequences.
-
-#### Querying novel sequences against the reference index
-Once you have your index (e.g., the one we built above: `index_toy`), you can estimate distance by running:
-```bash
-../krepp --num-threads 8 dist -i index_toy -q query_toy.fq | tee distances_toy.tsv
-```
-The first five lines of `distances_toy.tsv` are going to look like:
-```
-#software: krepp	#version: v0.0.4	#invocation :../krepp --num-threads 8 dist -l index_toy -q query_toy.fq
-SEQ_ID	REFERENCE_NAME	DIST
-||61435-4122	G000341695	0.0898062
-||61435-4949	G000830905	0.147048
-||61435-4949	G000341695	0.0740587
-||61435-4949	G000025025	0.131182
-||61435-4949	G000741845	0.0395985
-```
-
-Quite similarly, you can place reads by running:
-```bash
-../krepp --num-threads 8 place -i index_toy -q query_toy.fq | tee placements_toy.jplace
-```
-
-The resulting placement file is a JSON file in a special format called `jplace`:
-```bash
-head -n15 placements_toy.jplace
-```
-```
-{
-	"version" : 3,
-        "fields" : ["edge_num", "likelihood", "like_weight_ratio", "placement_distance", "pendant_length", "distal_length"],
-	"metadata" : {
-		"software" : "krepp",
-		"version" : "v0.0.4",
-		"repository" : "https://github.com/bo1929/krepp",
-		"invocation" : "../krepp --num-threads 8 place -l index_toy -q query_toy.fq"
-	},
-	"placements" :
-		[
-			{"n" : ["||61435-4122"], "p" : [[39, 0, 0.00108799, -12.2542, 0, 0.0257952]]},
-			{"n" : ["||61435-4949"], "p" : [[38, 0, 0.000709545, -35.0081, 0.96283, 0.0362437]]},
-			{"n" : ["||61435-317"], "p" : [[35, 0, 0.00585016, -28.701, 6.56765, 0.0363296]]},
-			{"n" : ["||61435-2985"], "p" : [[38, 0, 0.000709545, -25.4031, 0.0492549, 0.0114681]]},
-```
-
-You can proceed with your down-stream analysis using other tools, such as [`gappa`](https://github.com/lczech/gappa):
-```bash
-# filtering sequences without any match and hence an empty placement field
-grep -v "\[ \]" placements_toy.jplace | sed -z "s/},\n\t]/}\n\t]/g" > placements_toy-filtered.jplace
-# generating a colored tree based on placement densities across the backbone tree
-gappa examine heat-tree --jplace-path placements_toy-filtered.jplace --write-svg-tree
-```
 
 # Citation
 ```bibtex
