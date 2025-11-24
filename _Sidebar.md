@@ -5,6 +5,7 @@
 ### [Quickstart with a microbial index][quickstart]
 ### [Indexing reference genomes][indexing]
 ### [Available reference indexes][index-catalogue]
+### [Estimating distances from reads to genomes][estimating-distances]
 ### [Tutorial][tutorial]
 
 [home]: https://github.com/bo1929/krepp/wiki
@@ -13,4 +14,5 @@
 [toy-example]: https://github.com/bo1929/krepp/wiki/A-toy-example-for-testing
 [indexing]: https://github.com/bo1929/krepp/wiki/Indexing-reference-genomes
 [index-catalogue]: https://github.com/bo1929/krepp/wiki/Available-reference-indexes
+[estimating-distances]: https://github.com/bo1929/krepp/wiki/Estimating-distances
 [tutorial]: https://github.com/bo1929/krepp/wiki/Tutorial
