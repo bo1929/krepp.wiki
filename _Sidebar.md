@@ -1,8 +1,8 @@
 # Menu
-* [Home][home]
-* [Installation][installation]
-* [A toy example for testing][toy-example]
-* [Quickstart with a microbial index][quickstart]
+## [Home][home]
+## [Installation][installation]
+## [A toy example for testing][toy-example]
+## [Quickstart with a microbial index][quickstart]
 
 [home]: https://github.com/bo1929/krepp/wiki
 [quickstart]: https://github.com/bo1929/krepp/wiki/Quickstart
