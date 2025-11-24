@@ -34,6 +34,6 @@ If you would like to have your output in a tabular format, which could be easier
 If the index that you will use does not have a phylogeny, or if you would like to use a different phylogeny than the one in the index, you can provide a backbone tree (a Newick file) with the `-t` (`--nwk-file`) option. In this case, the tip labels of the tree and the genome IDs in the index have to match.
 
 Alternatively, you can perform taxonomic assignments via the `-l` (`--lineage-file`) option.
-This option expects a Greengenes2/GTDB style lineage file, which is essentially a mapping between reference genome IDs in the index and taxonomic lineages (see an example [here](https://github.com/bo1929/krepp/blob/master/test/lineages_toy.txt)). For WoL-v1, you can use [this file](https://biocore.github.io/wol/data/taxonomy/gtdb/lineages.txt.xz).
+This option expects a Greengenes2/GTDB style lineage file, which is essentially a mapping between reference genome IDs in the index and taxonomic lineages (see an example [here](https://github.com/bo1929/krepp/blob/master/test/lineages_toy.txt)). For WoL-v1, you can use [this file](https://biocore.github.io/wol/data/taxonomy/gtdb/lineages.txt.xz). It is also possible to decorate a phylogeny with taxonomic labels using [tax2tree](https://github.com/biocore/tax2tree).
 
 For the other options, either run `krepp place --help` or refer to [this section](Placing-on-a-tree). 
