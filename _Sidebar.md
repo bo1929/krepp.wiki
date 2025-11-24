@@ -5,7 +5,7 @@
 ### [Quickstart with a microbial index][quickstart]
 ### [Indexing reference genomes][indexing]
 ### [Available reference indexes][index-catalogue]
-### [Estimating distances from reads to genomes][estimating-distances]
+### [Estimating distances from queries][estimating-distances]
 ### [Tutorial][tutorial]
 
 [home]: https://github.com/bo1929/krepp/wiki
