@@ -1,3 +1,5 @@
+#### Basics of indexing
+
 Given a set of reference genomes and optionally a backbone tree, krepp can build an LSH index with colored k-mers by running
 ```bash
 krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk --num-threads 16
