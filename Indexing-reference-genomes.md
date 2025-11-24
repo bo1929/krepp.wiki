@@ -1,3 +1,5 @@
+You can first check if any of the available indexes [here](Available-reference-indexes) works for you. Otherwise, if you have your own set of references, or if you are targeting another domain than the available indexes, follow the steps below.
+
 #### Basics of indexing
 
 Given a set of reference genomes and optionally a backbone tree, krepp can build an LSH index with colored k-mers by running
