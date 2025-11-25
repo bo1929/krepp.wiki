@@ -11,7 +11,7 @@ We offer a wide range of indices for various datasets, which are listed in [this
 
 Detailed descriptions of options for the distance estimation (`krepp dist`) and phylogenetic placement (`krepp place`) are available in [Estimating distances](Estimating-distances) and [Placing on a tree](Placing-on-a-tree). krepp also offers a simpler functionality to quickly analyze query sequences against a single reference using `krepp sketch` and `krepp seek`, described [here](Simple-sketching-distances).
 
-We plan to make tutorials for specific tasks and various use cases available in [Tutorials page](Tutorials).
+We plan to post tutorials for specific tasks and various use cases available in [Tutorials page](Tutorials).
 
 ## Citation
 See the preprint on [BioRxiv](https://www.biorxiv.org/content/10.1101/2025.01.20.633730v1).
