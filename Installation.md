@@ -5,7 +5,7 @@ conda install bioconda::krepp
 ```
 This will install the latest available version, simply run `krepp --help` to test.
 
-If installation fails due to a libcurl-related error, try to switch to an environment with `Python <= 3.10`.
+If the installation fails due to a libcurl-related error, try to switch to an environment with `Python <= 3.10`.
 
 #### Compiling from the source
 To compile from the source, clone the repository with its submodules (might take a while) and compile with
