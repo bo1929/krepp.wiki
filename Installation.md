@@ -3,7 +3,7 @@ The easiest way to install krepp is by using [conda](https://anaconda.org/biocon
 ```bash
 conda install bioconda::krepp 
 ```
-The latest available version is `v0.6.0`, simply run `krepp --help` to test.
+This will install the latest available version, simply run `krepp --help` to test.
 
 If installation fails due to a libcurl-related error, try to switch to an environment with `Python <= 3.10`.
 
