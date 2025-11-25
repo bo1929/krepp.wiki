@@ -1,4 +1,10 @@
-A k-mer-based maximum likelihood tool for estimating distances of reads to genomes and phylogenetic placement, see the preprint [here](https://www.biorxiv.org/content/10.1101/2025.01.20.633730v1).
+krepp is a k-mer-based maximum likelihood tool for estimating distances of reads to genomes and phylogenetic placement.
+
+## Overview
+Similar to many other sequence analysis tools, krepp comprises two main stage: indexing and querying.
+You can index a set of reference genomes using the `krepp index` subcommand, and then use an index to perform queries: distance calculation from reads to genomes (`krepp dist`) or phylogenetic/taxonomic placement (`krepp place`).
+
+You can start by installing the tool or compiling from the source as described in [Installation](Installation).
 
 - [Installing krepp or compiling from source.](#installing-krepp-or-compiling-from-source)
 - [Building an index from multiple reference genomes](#building-an-index-from-multiple-reference-genomes)
@@ -9,6 +15,8 @@ A k-mer-based maximum likelihood tool for estimating distances of reads to genom
 
 
 # Citation
+See the preprint [here](https://www.biorxiv.org/content/10.1101/2025.01.20.633730v1).
+You can use the following BibTeX entry to cite krepp:
 ```bibtex
 @misc{sapci_k-mer-based_2025,
 	title = {A k-mer-based maximum likelihood method for estimating distances of reads to genomes enables genome-wide phylogenetic placement.},
@@ -24,9 +32,4 @@ A k-mer-based maximum likelihood tool for estimating distances of reads to genom
 	note = {Pages: 2025.01.20.633730
 Section: New Results},
 }
-
 ```
-
-# TODO
-- Check for duplicate entries in input references.
-
