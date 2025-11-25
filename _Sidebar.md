@@ -7,7 +7,7 @@
 ### [Available reference indexes][index-catalogue]
 ### [Estimating distances from queries][estimating-distances]
 ### [Placing on a tree][phylogenetic-placement]
-### [Simple sketching distances][simple-sketching]
+### [Simple sketching & sequence distances][simple-sketching]
 ### [Tutorials][tutorials]
 
 [home]: https://github.com/bo1929/krepp/wiki
