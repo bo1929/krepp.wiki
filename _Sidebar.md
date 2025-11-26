@@ -19,4 +19,4 @@
 [estimating-distances]: https://github.com/bo1929/krepp/wiki/Estimating-distances
 [phylogenetic-placement]: https://github.com/bo1929/krepp/wiki/Placing-on-a-tree
 [sketching-distances]: https://github.com/bo1929/krepp/wiki/Sketching-and-sequence-distances
-[tutorials]: https://github.com/bo1929/krepp/wiki/Tutorials
+[tutorials]: https://github.com/bo1929/krepp/wiki/Tutorial
