@@ -3,6 +3,8 @@ Instead of building an index from scratch, you may use one of the public ones. W
 Some of these indices overlap, and you could just pick the one that you can afford in terms of memory available on your machine.
 Simply copy the link, and use `wget` or `curl`. You may need to use `wget --no-check-certificate` or `curl -k`.
 
+The indexes listed here are either tarred or tarred and gzipped; you can extract the files via `tar -xvf` or `tar -xzvf`, respectively, before using krepp with them.
+
 ## Prokaryotic indices
 * GTDB release 220 (all archaeal and bacterial genomes, **201 GB**) - [index*](https://kreppref.s3.us-west-1.amazonaws.com/index_prok-GTDB_R09_RS220-k29w43-h13.tar), [tree](https://data.ace.uq.edu.au/public/gtdb/data/releases/release220/220.0/), [metadata](https://data.ace.uq.edu.au/public/gtdb/data/releases/release220/220.0/)
 * Web of Life - v2 (15,493 archaeal and bacterial genomes, **41 GB**): [index](https://ter-trees.ucsd.edu/data/krepp/index_WoLv2-k29w35-h14.tar.gz), [tree](https://ter-trees.ucsd.edu/data/krepp/misc/backbone_tree-WoLv2.nwk.gz), [metadata](https://ter-trees.ucsd.edu/data/krepp/misc/metadata-WoLv2.tsv.gz)
