@@ -26,9 +26,9 @@ This may cost you some accuracy as fewer *k*-mers will be indexed, but shouldn't
 
 The peak memory usage during the index construction could also be reduced to the memory level available by partitioning the index into smaller pieces. This is done by a variation of FracMinHash, controlled by options `-m` and `-r`.
 `krepp` partitions the index into `-m` (more or less) equally sized pieces, and these partitions could be built independently, but one can query them together.
-The `-r` option determines the partition that is going to be constructed: if `--no-frac` is given, only the `-r`th partition, otherwise all partitions from 0th to `-r`th, will be constructed and saved (see `krank index --help` for details).
+The `-r` option determines the partition that is going to be constructed: if `--no-frac` is given, only the `-r`th partition, otherwise all partitions from 0th to `-r`th, will be constructed and saved (see `krepp index --help` for details).
 You don't need to construct all partitions; `krepp` will search in whatever is available, and these partitions can be distributed independently.
-The default is `-m 5 -r 1 --frac`, so 40% (0th and 1st of 5 partitions) of the minimized *k*-mers will be indexed.
+The default is `-m 4 -r 1 --frac`, so 50% (0th and 1st of 4 partitions) of the minimized *k*-mers will be indexed.
 The only requirement is keeping the `-m` value (and of course `-i` and `-t`) fixed across all partitions.
 For instance, one can index 3% percent of the reference *k*-mers and construct a lightweight index by running:
 ```bash
