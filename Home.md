@@ -14,7 +14,7 @@ Detailed descriptions of options for the distance estimation (`krepp dist`) and 
 We plan to post tutorials for specific tasks and various use cases available in [Tutorials page](Tutorials).
 
 ## Citation
-See the preprint on [BioRxiv](https://www.biorxiv.org/content/10.1101/2025.01.20.633730v1).
+See the manuscript in [Genome Biology](https://link.springer.com/article/10.1186/s13059-026-03999-y).
 You can use the following BibTeX entry to cite krepp:
 ```bibtex
 @article{sapci_krepp_2026,
