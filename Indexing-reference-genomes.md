@@ -10,7 +10,7 @@ where
 * `--num-threads` is simply the number of threads,
 * `-o` is the directory where the index will be stored,
 * `-i` is a tab-separated file where the first column is for the IDs of references, i.e., leaves of the tree, and the second column is for the paths (or the URLs) to corresponding reference genomes (e.g., FASTA),
-* `-t` is the optional backbone tree in Newick format matching the genome IDs (i.e., leaf labels) given (must be rooted and with labeled internal nodes). 
+* `-t` is the optional backbone tree in Newick format matching the genome IDs (i.e., leaf labels) given. 
 
 Run `krepp build --help` to see more options and details.
 If you do not have a tree, or if you are mainly interested in estimating distances, run `krepp index` without the `-t` option (with the side effect of potentially making the color index slightly larger).
