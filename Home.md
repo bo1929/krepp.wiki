@@ -1,5 +1,7 @@
 krepp is a k-mer-based maximum likelihood tool for estimating distances of reads to genomes and phylogenetic placement.
 
+Join this [group](https://groups.google.com/g/krepp) for announcements and discussions, and to ask questions regarding krepp.
+
 ## Overview
 krepp comprises two main stages: indexing and querying.
 You can index a set of reference genomes using the `krepp index` subcommand, and then use an index to perform queries: distance calculation from reads to genomes (`krepp dist`) or phylogenetic/taxonomic placement (`krepp place`).
