@@ -38,7 +38,7 @@ krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk --num-t
 ```
 or, alternatively
 ```bash
-krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk--num-threads 4 -m 100 -r 2 --frac
+krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk --num-threads 4 -m 100 -r 2 --frac
 ```
 This would be faster, but with increased memory use during the index construction, despite resulting in an index of the same size.
 Perhaps later, if you don't think this works well for your task, you can build the remaining 47% of the index and complete it to 50% by running
