@@ -61,7 +61,7 @@ We will use the `dist` subcommand of krepp via `krepp dist`.
 Suppose you have a FASTQ file named `xyz.fq` and an index in a directory `index_mitochondrion-RefSeq20240913`.
 To compute the distance between each read in `xyz.fq` and all sufficiently close mitogenomes indexed, run the command below.
 ```bash
-# Compute distances and filter any mapping above 15% sequence similarity
+# Compute distances and filter any mapping above 15% sequence distance
 krepp dist -i index_mitochondrion-RefSeq20240913 -q xyz.fq --dist-max 0.15 --filter
 ```
 
