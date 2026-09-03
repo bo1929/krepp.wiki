@@ -33,6 +33,8 @@ SEQ_ID  DISTAL_NODE     EDGE_NUM        LWR     DIST
 ```
 The first commented line is for the version information, together with the command used. The second line is the decorated Newick tree as it would appear in a jplace file. `DISTAL_NODE` is the label of the distal node (including internal nodes) under the placement edge (NA if the node is not labeled). `EDGE_NUM` is the same as `edge_num` in the jplace format.
 
+By default, krepp assigns edge numbers (`{i}` decorations) by post-order traversal of the tree as specified by `jplace`. If you prefer to fix the edge numbering yourself (e.g., to keep a decoration consistent across multiple `place` runs or with other tools), you can also use a jplace-style decorated tree with `-t` (e.g., `(RefA:0.1{10},RefB:0.2{11}){12};`).
+
 #### Configuring the placement algorithm
 The default algorithm reports all placements with distances indistinguishable from the distance of the closest tip (`--multi`). If `--no-multi` is given, krepp reports only the *best* placement, which corresponds to the edge above the largest clade among potential placements.
 
