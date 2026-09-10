@@ -32,22 +32,19 @@ The default is `-m 4 -r 1 --frac`, so 50% (0th and 1st of 4 partitions) of the m
 The only requirement is keeping the `-m` value (and of course `-i` and `-t`) fixed across all partitions.
 For instance, one can index 3% percent of the reference *k*-mers and construct a lightweight index by running:
 ```bash
-krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk --num-threads 8 -m 100 -r 99 --no-frac
-krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk --num-threads 8 -m 100 -r 98 --no-frac
-krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk --num-threads 8 -m 100 -r 97 --no-frac
+krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk --num-threads 8 -m 100 -r 0 --no-frac
+krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk --num-threads 8 -m 100 -r 1 --no-frac
+krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk --num-threads 8 -m 100 -r 2 --no-frac
 ```
 or, alternatively
 ```bash
 krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk --num-threads 4 -m 100 -r 2 --frac
 ```
 This would be faster, but with increased memory use during the index construction, despite resulting in an index of the same size.
-Perhaps later, if you don't think this works well for your task, you can build the remaining 47% of the index and complete it to 50% by running
+
+If you have a small memory machine, you can iterate over partitions and build the entire index in a more scalable manner:
 ```bash
-krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk --num-threads 4 -m 100 -r 46 --frac
-```
-or maybe, if you have a small memory machine, you can iterate over partitions
-```bash
-seq 1 46 | xargs -I{} -P2 bash -c "krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk --num-threads 8 -m 100 -r {} --no-frac"
+seq 0 9 | xargs -I{} -P2 bash -c "krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk --num-threads 8 -m 10 -r {} --no-frac"
 ```
 
 Just stick to the defaults if everything works or if you don't run out of memory.
