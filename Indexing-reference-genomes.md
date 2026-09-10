@@ -46,5 +46,3 @@ If you have a small memory machine, you can iterate over partitions and build th
 ```bash
 seq 0 9 | xargs -I{} -P2 bash -c "krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk --num-threads 8 -m 10 -r {} --no-frac"
 ```
-
-Just stick to the defaults if everything works or if you don't run out of memory.
