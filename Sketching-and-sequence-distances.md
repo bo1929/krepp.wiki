@@ -5,7 +5,7 @@ krepp sketch -i /path/to/input.fasta -o /path/to/sketch --num-threads 16
 ```
 where `-i` is a URL or a filepath containing reference sequences from which *k*-mers will be extracted, and `-o` is the path to save the resulting sketch as a single binary file.
 
-A sketch can not be used for phylogenetic placement, but you can efficiently seek query sequences in a sketch to get distance estimates by running
+A sketch cannot be used for phylogenetic placement, but you can efficiently seek query sequences in a sketch to get distance estimates by running
 ```bash
 krepp seek -i /path/to/sketch -q /path/to/query.fastq --num-threads 16
 ```

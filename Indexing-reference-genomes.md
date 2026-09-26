@@ -12,11 +12,11 @@ where
 * `-i` is a tab-separated file where the first column is for the IDs of references, i.e., leaves of the tree, and the second column is for the paths (or the URLs) to corresponding reference genomes (e.g., FASTA),
 * `-t` is the optional backbone tree in Newick format matching the genome IDs (i.e., leaf labels) given. 
 
-Run `krepp build --help` to see more options and details.
+Run `krepp index --help` to see more options and details.
 If you do not have a tree, or if you are mainly interested in estimating distances, run `krepp index` without the `-t` option (with the side effect of potentially making the color index slightly larger).
 An index constructed without a backbone cannot be used for phylogenetic placement without providing a tree later, but distance estimates stay the same. You can always specify a backbone with the `krepp place` subcommand, using the `-t` (`--nwk-file`) option. Note that the tip labels of the phylogeny have to match the reference IDs given in `/path/to/input.tsv`.
 
-We note that memory use increases almost linearly with `-num-threads` for the `index` subcommand, and hence, you may want to decrease it if you run out of memory.
+We note that memory use increases almost linearly with `--num-threads` for the `index` subcommand, and hence, you may want to decrease it if you run out of memory.
 This is not the case for `dist`, `place`, and `seek` commands; feel free to use all cores available during the query time.
 
 #### Controlling the peak memory use and *k*-mer subsampling
@@ -30,7 +30,7 @@ The `-r` option determines the partition that is going to be constructed: if `--
 You don't need to construct all partitions; `krepp` will search in whatever is available, and these partitions can be distributed independently.
 The default is `-m 4 -r 1 --frac`, so 50% (0th and 1st of 4 partitions) of the minimized *k*-mers will be indexed.
 The only requirement is keeping the `-m` value (and of course `-i` and `-t`) fixed across all partitions.
-For instance, one can index 3% percent of the reference *k*-mers and construct a lightweight index by running:
+For instance, one can index 3% of the reference *k*-mers and construct a lightweight index by running:
 ```bash
 krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk --num-threads 8 -m 100 -r 0 --no-frac
 krepp index -o /path/to/index -i /path/to/input.tsv -t /path/to/tree.nwk --num-threads 8 -m 100 -r 1 --no-frac

@@ -16,7 +16,7 @@ krepp does not report unplaced sequences, but the total number of queries can be
 
 Alternatively, you can use `--tabular` option to report placements in a tab-separated format, where each row corresponds to a placement, and hence, a read can appear in multiple rows. The format is quite intuitive:
 ```
-# software: krepp       version: v0.6.0 invocation :krepp place -i index_toy/ -q query_toy.fq --tabular
+# software: krepp       version: v0.10.2 invocation :krepp place -i index_toy/ -q query_toy.fq --tabular
 # (G001917855:0.4290{0},(G001918235:0.5280{1},(((((G000526415:0.1764{2},G001306135:0.2276{3})N1779:0.0365{4},(G000016665:0.1683{5},(G000735195:0.0276{6},G000018865:0.0229{7})N2640:0.1610{8
 })N1780:0.0609{9})N1532:0.1058{10},G000021685:0.3879{11})N1303:0.0337{12},(G002010545:0.3919{13},((G001050235:0.1711{14},G001306055:0.1635{15})N5461:0.1783{16},G001567105:0.2932{17})N2355:
 0.1933{18})N1304:0.0560{19})N1099:0.0288{20},(G000702505:0.1445{21},G001914715:0.1983{22})N1305:0.2353{23},(G001796575:0.3977{24},G001795015:0.4213{25},((G001796415:0.2756{26},(G002010445:

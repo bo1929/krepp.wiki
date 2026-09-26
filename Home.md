@@ -6,14 +6,14 @@ Join this [group](https://groups.google.com/g/krepp) for announcements and discu
 krepp comprises two main stages: indexing and querying.
 You can index a set of reference genomes using the `krepp index` subcommand, and then use an index to perform queries: distance calculation from reads to genomes (`krepp dist`) or phylogenetic/taxonomic placement (`krepp place`).
 
-You can start by installing the tool or compiling from the source as described in [Installation](Installation). A toy dataset is available in [here](https://github.com/bo1929/krepp/tree/master/test). You can make yourself familiar with the commands and test your installation by following [this little tutorial](A-toy-example-for-testing).
+You can start by installing the tool or compiling from the source as described in [Installation](Installation). A toy dataset is available [here](https://github.com/bo1929/krepp/tree/master/test). You can make yourself familiar with the commands and test your installation by following [this little tutorial](A-toy-example-for-testing).
 
 If you would like to use a prebuilt microbial index, see [Quickstart](Quickstart) for a brief overview of commands.
 We offer a wide range of indices for various datasets, which are listed in [this catalogue](Available-reference-indexes). You can pick one that fits your needs and install it. If you would like to index from scratch using your own dataset or phylogeny, refer to [Indexing reference genomes](Indexing-reference-genomes).
 
-Detailed descriptions of options for the distance estimation (`krepp dist`) and phylogenetic placement (`krepp place`) are available in [Estimating distances](Estimating-distances) and [Placing on a tree](Placing-on-a-tree). krepp also offers a simpler functionality to quickly analyze query sequences against a single reference using `krepp sketch` and `krepp seek`, described [here](Simple-sketching-distances).
+Detailed descriptions of options for the distance estimation (`krepp dist`) and phylogenetic placement (`krepp place`) are available in [Estimating distances](Estimating-distances) and [Placing on a tree](Placing-on-a-tree). krepp also offers a simpler functionality to quickly analyze query sequences against a single reference using `krepp sketch` and `krepp seek`, described [here](Sketching-and-sequence-distances).
 
-We plan to post tutorials for specific tasks and various use cases available in [Tutorials page](Tutorials).
+Tutorials for specific tasks and use cases are available on the [Tutorials page](Tutorials).
 
 ## Citation
 See the manuscript in [Genome Biology](https://link.springer.com/article/10.1186/s13059-026-03999-y).
